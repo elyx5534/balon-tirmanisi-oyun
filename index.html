@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balon Tırmanışı: ücretsiz Windows oyunu</title>
+<meta name="description" content="Sırtındaki dev balonu patlatmadan dağın zirvesine çık. Windows için ücretsiz indir.">
+<meta property="og:title" content="Balon Tırmanışı">
+<meta property="og:description" content="Sırtındaki dev balonu patlatmadan dağın zirvesine çık.">
+<meta property="og:image" content="https://elyx5534.github.io/balon-tirmanisi-oyun/resim/kapak.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='16' cy='13' rx='11' ry='12' fill='%23e8503f'/><path d='M13 25h6l-3-4z' fill='%23b83426'/></svg>">
+<style>
+:root{--gece:#16263f;--sari:#ffcf3f;--sari2:#c99a17;--krem:#fff8ea;--kirmizi:#c93d2e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--krem);color:var(--gece);font:18px/1.6 Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif}
+.kap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{min-height:min(88vh,860px);display:flex;align-items:center;background:linear-gradient(90deg,rgba(14,28,50,.86) 0,rgba(14,28,50,.6) 38%,rgba(14,28,50,0) 62%),url(resim/kapak.jpg) 62% center/cover}
+header .kap{width:100%}
+header .ic{max-width:480px;color:#fff;padding:56px 0}
+h1{font-size:clamp(2.7rem,6.5vw,4.6rem);line-height:1;margin:0 0 20px;text-wrap:balance}
+header p{font-size:1.2rem;margin:0 0 28px}
+.indir{display:inline-block;background:var(--sari);color:var(--gece);font-weight:700;font-size:1.3rem;text-decoration:none;padding:15px 30px;border-radius:14px;box-shadow:0 5px 0 var(--sari2)}
+.indir:hover{filter:brightness(1.06)}
+.indir:active{transform:translateY(4px);box-shadow:0 1px 0 var(--sari2)}
+a:focus-visible{outline:3px solid var(--kirmizi);outline-offset:4px}
+header small{display:block;margin-top:18px;font-size:.95rem;color:#dbe7f7}
+section{padding:72px 0 0}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.15;margin:0 0 24px}
+.izgara{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+figure{margin:0;grid-column:span 2}
+figure.genis{grid-column:span 3}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+figcaption{margin-top:8px;font-size:1rem}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+ol{margin:0;padding-left:1.3em}
+li{margin-bottom:10px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px;align-items:baseline}
+dt{font-weight:700}
+dt span{display:inline-block;background:var(--gece);color:#fff;border-radius:7px;padding:2px 11px}
+dd{margin:0}
+footer{margin-top:80px;background:var(--gece);color:#dbe7f7;padding:32px 0;font-size:.95rem}
+footer a{color:var(--sari)}
+@media(max-width:760px){
+ header{align-items:flex-end;min-height:86vh;background:linear-gradient(0deg,rgba(14,28,50,.94) 0,rgba(14,28,50,.72) 48%,rgba(14,28,50,0) 80%),url(resim/kapak.jpg) 66% top/auto 100%}
+ header .ic{padding:40px 0}
+ figure,figure.genis{grid-column:1/-1}
+ .iki{grid-template-columns:1fr;gap:48px}
+ section{padding-top:56px}
+}
+</style>
+</head>
+<body>
+<header><div class="kap"><div class="ic">
+<h1>Balon Tırmanışı</h1>
+<p>Sırtında dev bir helyum balonu var. Dallara değdirmeden, rüzgâra kaptırmadan dağın zirvesine çıkar.</p>
+<a class="indir" href="https://github.com/elyx5534/balon-tirmanisi-oyun/releases/latest/download/BalonTirmanisi.zip">Windows için indir</a>
+<small>Ücretsiz. 37 MB, Windows 10 veya 11 (64 bit).</small>
+</div></div></header>
+<main class="kap">
+<section>
+<h2>Dağın çevresinde dön, içinden geç, zirvede dans et</h2>
+<div class="izgara">
+<figure class="genis"><img src="resim/dag.jpg" alt="Çiçekli ormanın ortasında zirveye dönerek çıkan yol" loading="lazy"><figcaption>15 level, her biri öncekinden zor.</figcaption></figure>
+<figure class="genis"><img src="resim/tunel.jpg" alt="Gün batımında tünelden çıkan oyuncu ve kırmızı balonu" loading="lazy"><figcaption>Yol yer yer dağın içindeki tünellere girer.</figcaption></figure>
+<figure><img src="resim/kis.jpg" alt="Karlı dağda, rüzgâr altında tünele yaklaşan oyuncu" loading="lazy"><figcaption>Rüzgâr balonu sallar, kontrol zorlaşır.</figcaption></figure>
+<figure><img src="resim/karakter.jpg" alt="Tavşan kulaklı karakterin görünüşünün seçildiği ekran" loading="lazy"><figcaption>Karakterini ve balonunu kendin seç.</figcaption></figure>
+<figure><img src="resim/dans.jpg" alt="Zirvedeki renkli pistte dans eden karakter" loading="lazy"><figcaption>Zirvede dans et, kazandığın altınla beceri al.</figcaption></figure>
+</div>
+</section>
+<section class="iki">
+<div>
+<h2>Nasıl kurulur?</h2>
+<ol>
+<li><b>Windows için indir</b> düğmesine bas.</li>
+<li>İnen <b>BalonTirmanisi.zip</b> dosyasına sağ tıkla, <b>Tümünü ayıkla</b> de.</li>
+<li>Açılan klasörde <b>BalonTirmanisi.exe</b> dosyasına çift tıkla.</li>
+<li>Oyunun ücretli yayıncı imzası olmadığı için Windows "Bilgisayarınızı korudu" diyebilir. Dosyayı bu sayfadan indirdiysen <b>Ek bilgi</b>, sonra <b>Yine de çalıştır</b> de.</li>
+</ol>
+</div>
+<div>
+<h2>Nasıl oynanır?</h2>
+<dl>
+<dt><span>Fare</span></dt><dd>Balonu yönlendir</dd>
+<dt><span>W A S D</span></dt><dd>Yürü</dd>
+<dt><span>Space</span></dt><dd>Zıpla, basılı tutunca süzül</dd>
+<dt><span>Esc</span></dt><dd>Mola ve ses ayarları</dd>
+</dl>
+<p>Balon kızıl uçlu dal ve kayalarda patlar. Ne kadar sert çarparsan o kadar geriye uçarsın.</p>
+<p>Aynı ağdaki arkadaşlarınla birlikte de oynayabilirsin: biri <b>Oda kur</b> der, diğerleri <b>Katıl</b>.</p>
+</div>
+</section>
+</main>
+<footer><div class="kap"><a href="https://github.com/elyx5534/balon-tirmanisi-oyun/releases">Bütün sürümler</a>. Godot Engine ile yapıldı.</div></footer>
+</body>
+</html>
